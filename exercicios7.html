@@ -1,0 +1,85 @@
+ <html lang="pt-br" dir="ltr">
+
+    <head>
+
+        <title>Document</title>
+        <meta charset="uft-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+    </head>
+
+    <main class="container">
+        <div class="fundo">
+
+                <div class="box">Um texto legal aqui</div>
+
+        </div>
+
+
+        <div class="linha-textos">
+            <h3 class="vermelho">Um texto legal aqui</h3>
+            <h3 class="azul"><i>Um texto legal aqui</i></h3>
+            <h3 class="cinza">Um texto legal aqui</h3>
+        </div>
+
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit...
+            <b><i>elementum ante maximus hendrerit.</i></b>
+        </p>
+    
+    </main>
+
+    <style>
+
+        .container {
+            width: 800px;
+            margin: auto;
+            background: white;
+            padding-bottom: 20px;
+        }
+
+
+        .fundo{
+            background-image: url(assets/img/camisa-palmeiras.jpg);
+            background-size: cover;
+            width: 100%;
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        /* caixa vermelha central */
+        .box {
+
+            background: red;
+            padding: 20px 40px;
+            color: black;
+        }
+
+        /* linha com 3 textos */
+        .linha-textos {
+            display: flex;
+            justify-content: space-around;
+            margin: 20px 0;
+        }
+
+        .vermelho {
+            color: red;
+        }
+
+        .azul {
+            color: blue;
+        }
+
+        .cinza {
+            color: #444;
+        }
+
+        /* parágrafo */
+        p {
+            padding: 0 40px;
+            line-height: 1.5;
+        }
+    </style>
+
+</html>

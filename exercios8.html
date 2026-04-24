@@ -1,0 +1,88 @@
+<html lang="pt-br" dir="ltr">
+
+    <head>
+
+        <title>Document</title>
+        <meta charset="uft-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+    </head>
+
+    <main>
+        <div class="linha1">
+            <img src="assets/img/camisa-palmeiras.jpg">
+        </div>
+
+        <div class="linha2">
+            <img src="assets/img/camisa-palmeiras.jpg">
+            <img src="assets/img/camisa-palmeiras.jpg">
+        </div>
+
+        <div class="linha3">
+            <img src="assets/img/camisa-palmeiras.jpg">
+            <img src="assets/img/camisa-palmeiras.jpg">
+            <img src="assets/img/camisa-palmeiras.jpg">
+        </div>
+
+        <div class="linha4">
+            <img src="assets/img/camisa-palmeiras.jpg">
+            <img src="assets/img/camisa-palmeiras.jpg">
+            <img src="assets/img/camisa-palmeiras.jpg">
+        </div>
+
+    </main>
+
+    <style>
+
+        * {
+            border: 0;
+            margin: 0;
+            padding: 0;
+            text-decoration: none;
+            box-sizing: border-box;
+        }
+        
+        main {
+        width: 900px;
+        margin: auto;
+        }
+
+        /* TODAS AS LINHAS */
+        main div {
+        display: flex;
+        padding: 30px;
+        }
+
+        /* imagens */
+        img {
+        width: 120px;
+        }
+
+        /* linha 1 centro */
+        .linha1 {
+        background: #ccc;
+        justify-content: center;
+        }
+
+        /* linha 2 espaço entre lados */
+        .linha2 {
+        background: #e8ddb5;
+        justify-content: space-between;
+        }
+
+        /* linha 3 espaço igual */
+        .linha3 {
+        background: #a9c2d1;
+        justify-content: space-around;
+        }
+
+        /* linha 4 coluna centralizada */
+        .linha4 {
+        background: #d7a9c8;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        }
+    </style>
+
+</html>
